@@ -139,7 +139,7 @@ nav a:hover {
 
 .small-videos-item {
     padding: 5px;
-    width: 170px;
+    width: 162px;
 }
 
 #footer {
@@ -200,8 +200,8 @@ blockquote {
 }
 
 .youtube_thumbnail {
-    width: 170px;
-    height: 110px;
+    width: 162px;
+    height: 100px;
     object-fit: cover;
     object-position: 0 -16px;
 }
