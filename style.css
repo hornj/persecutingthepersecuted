@@ -1,9 +1,10 @@
 html {
-    padding: 0px 10px;
+    padding: 0;
 }
 
 body {
-    margin: 0px;
+    margin: 0;
+    overflow-x: hidden;
 /*  background-image: url("notebook_paper.jpg"); */
 }
 
@@ -61,7 +62,6 @@ button:active {
 }
 
 #content {
-    min-height: 100%;
     width: 100%;
     max-width: 900px;
     margin: 0 auto;
@@ -77,13 +77,13 @@ nav {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    padding: 15px 0px;
-    margin: 10px 0px 15px 0px;
+    padding: 15px 0;
+    margin: 10px 0 15px 0;
 }
 
 nav a {
     cursor: pointer;
-    margin: 0px 20px;
+    margin: 0 20px;
     color: black;
     text-decoration: none;
     font-size: 19px;
@@ -97,7 +97,7 @@ nav a:hover {
 }
 
 .section {
-    margin: 75px 0px;
+    margin: 75px 0;
 }
 
 .section h3 {
@@ -153,7 +153,7 @@ nav a:hover {
 
 h1 {
     padding-bottom: 5px;
-    margin: 0px 10%;
+    margin: 0 10%;
     font-size: 55px;
 }
 
@@ -170,7 +170,7 @@ blockquote {
 
 .video {
     position: relative;
-    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    padding-bottom: 56.25%;
     height: 0;
     overflow: hidden;
 }
@@ -203,7 +203,7 @@ blockquote {
     width: 170px;
     height: 110px;
     object-fit: cover;
-    object-position: 0px -16px;
+    object-position: 0 -16px;
 }
 
 .small-videos-item a h5 {
